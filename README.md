@@ -2,9 +2,75 @@
 
 **Latest mockups:** [Assignment 4 high-fidelity mockups](NateChen_Assignment4_Mockups.pdf)
 
-**Live site:** Not published yet
+**Live site:** https://hc4720-dotcom.github.io/f26-nyu-project-chen-nate/
 
 ## Project Log
+
+### Week 11 — November 29, 2026
+
+**Main user story:** As a young adult who wants one Manhattan suggestion
+quickly, I want to choose my mood, place type, and area and receive one clear
+recommendation so that I can decide where to go without searching a long list.
+
+**Acceptance criteria:**
+
+- The user can select one of six moods, one of six place types, and one Manhattan area.
+- The visible summary always agrees with the three current selections.
+- Selecting **Show my recommendation** opens one result that reflects the chosen place type and area and keeps all three preferences visible.
+- The user can open a detail page, return to the recommendation, or edit the choices without losing the current selections.
+- The full flow works at 375px and 1440px without horizontal scrolling or Console errors.
+
+**Live page:** https://hc4720-dotcom.github.io/f26-nyu-project-chen-nate/
+
+**Punch list results**
+
+- [x] Make the place-type controls change the same state used by the mood and area controls.
+- [x] Carry mood, place type, and area from the selection page to the recommendation and detail pages.
+- [x] Replace the static recommendation with a result that changes by place type and Manhattan area.
+- [x] Make Edit Choices and Back preserve the user's current selections.
+- [x] Remove unfinished illustration labels and replace them with simple built-in visual panels.
+- [x] Check the main flow at 375px and 1440px and fix broken-looking or dead controls.
+- **Cut:** Multiple results and a random “Try another” feature. The main story promises one thoughtful suggestion, so adding browsing would weaken the project's focus and take time away from finishing the required path.
+
+**What my user test showed:** A classmate understood the purpose of NYC by Mood
+and found the mood-based recommendation useful, but said the homepage felt
+dense because explanatory content and the preference controls competed for
+attention. I kept the three decisions in a clear numbered sequence, removed
+the placeholder explanations, and made every change update one compact summary.
+The test also confirmed that the next screen needed to visibly carry the user's
+choices; the recommendation and detail pages now do that.
+
+**Test tasks:**
+
+1. Choose a mood, place type, and Manhattan area that fit what you want to do today, then find one recommendation.
+2. Change one of your choices and confirm that the recommendation changes with it.
+3. Open the place details, return to the recommendation, and then edit your choices.
+
+**What changed since my Week 4 mockup, and why:** The overall colors, type, and
+three-step structure remain the same. I replaced the static illustration
+placeholders with lightweight abstract visuals so the pages look intentional
+without relying on unfinished media. I also changed “Try another” to “Change
+choices” because the product is meant to offer one focused result rather than
+an endless list.
+
+**The hardest problem this semester, and how I solved it:** The hardest part
+was keeping three choices consistent across separate static HTML pages. I put
+the choices in one state object, let `render()` redraw everything that depends
+on that state, and send the three values through URL query parameters. The
+recommendation and detail pages read those values and render the same result,
+so the interface does not contradict itself.
+
+**What I'd build next if I had more time:** I would verify a larger place
+dataset, add original photography or illustrations, and test the matching
+logic with more users before adding saved places or multiple recommendations.
+
+**AI use:** I defined the main user story from the existing project, used the
+classmate's feedback to decide what needed attention, and chose to keep the
+one-recommendation concept. I used OpenAI Codex to help implement and debug the
+state-to-query-parameter flow, create the small recommendation dataset, check
+the responsive pages, and organize this Week 11 entry. I reviewed the visible
+choices, cuts, wording, and final interaction so that the result follows my
+existing mockups and project decisions.
 
 ### Week 10 — November 23, 2026
 
