@@ -77,12 +77,12 @@
         </p>
         <p class="hero-action"><a class="button button-primary" href="#mood">Start choosing</a></p>
 
-        <figure class="art-placeholder">
-          <p>City illustration placeholder</p>
-          <figcaption>
-            The finished design will include the NYC by Mood city illustration.
-          </figcaption>
-        </figure>
+        <div class="city-visual" role="img" aria-label="Abstract New York City mood map">
+          <span class="visual-kicker">NYC</span>
+          <strong>One mood.<br />One place.</strong>
+          <span class="visual-dot visual-dot-one" aria-hidden="true"></span>
+          <span class="visual-dot visual-dot-two" aria-hidden="true"></span>
+        </div>
       </section>
 
       <form class="preference-form" aria-label="Manhattan recommendation preferences">
@@ -105,14 +105,7 @@
           <p>Pick one kind of little detour.</p>
           <fieldset class="choice-group">
             <legend class="visually-hidden">Choose a place type</legend>
-            <div class="choice-grid place-grid">
-              <button class="choice is-selected" type="button" aria-pressed="true">Cafe</button>
-              <button class="choice" type="button" aria-pressed="false">Bookstore</button>
-              <button class="choice" type="button" aria-pressed="false">Museum</button>
-              <button class="choice" type="button" aria-pressed="false">Park</button>
-              <button class="choice" type="button" aria-pressed="false">Library</button>
-              <button class="choice" type="button" aria-pressed="false">Restaurant</button>
-            </div>
+            <div id="place-options" class="choice-grid place-grid"></div>
           </fieldset>
         </section>
 
@@ -139,7 +132,7 @@
             We'll prioritize calm, low-noise spots.
           </p>
           <p class="summary-action">
-            <a class="button button-primary" href="recommendation.html">
+            <a id="recommendation-link" class="button button-primary" href="recommendation.html">
               Show my recommendation
             </a>
           </p>
