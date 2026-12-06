@@ -3,98 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Visit information for REMI Flower and Coffee, recommended by NYC by Mood."
-    />
-    <title>REMI Flower &amp; Coffee | NYC by Mood</title>
+    <meta name="description" content="More about your NYC by Mood recommendation." />
+    <title>Place details | NYC by Mood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <!-- SITE HEADER AND NAVIGATION -->
-    <header class="site-header">
-      <div class="page-shell">
-        <a class="brand" href="index.html" aria-label="NYC by Mood home">
-          <span aria-hidden="true">☼</span> NYC by Mood
-        </a>
-
-        <nav aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a href="index.html">Explore</a></li>
-            <li><a href="index.html#how-it-works">How it works</a></li>
-          </ul>
-        </nav>
-        <details class="mobile-nav">
-          <summary aria-label="Open navigation">Menu</summary>
-          <nav aria-label="Mobile navigation">
-            <ul>
-              <li><a href="index.html">Explore</a></li>
-              <li><a href="index.html#how-it-works">How it works</a></li>
-            </ul>
-          </nav>
-        </details>
-      </div>
+    <header class="site-chrome">
+      <a class="wordmark" href="index.html">NYC by Mood</a>
+      <p class="chrome-note">The place, in a little more detail</p>
     </header>
 
-    <main id="main-content" class="page-shell detail-page">
-      <!-- PLACE HEADING AND TAGS -->
-      <section class="content-section detail-intro" aria-labelledby="detail-title">
-        <p><a id="back-to-recommendation" class="text-link" href="recommendation.html">Back to recommendation</a></p>
-        <p id="detail-meta" class="eyebrow">Cafe / Midtown</p>
-        <h1 id="detail-title">REMI Flower &amp; Coffee</h1>
-        <p id="detail-neighborhood">Turtle Bay, Manhattan</p>
-        <ul id="detail-preference-tags" class="tag-list" aria-label="Selected preferences"></ul>
-      </section>
-
-      <!-- PLACE STORY AND ILLUSTRATION -->
-      <section class="content-section detail-story" aria-labelledby="place-story-title">
-        <div class="place-visual" role="img" aria-label="Abstract illustration for the recommended place">
-          <span id="detail-place-icon" class="place-icon" aria-hidden="true">☕</span>
-          <span id="detail-visual-label">A calm city stop</span>
+    <main id="main-content" class="result-shell">
+      <p><a id="back-to-recommendation" class="edit-link" href="recommendation.html">← Back to recommendation</a></p>
+      <article class="detail-editorial">
+        <div>
+          <p class="annotation">A closer look</p>
+          <h1 id="detail-title" class="result-name">Your place</h1>
+          <p id="detail-neighborhood" class="result-neighborhood"></p>
         </div>
-        <h2 id="place-story-title">Why it fits this moment</h2>
-        <p id="detail-description" class="intro-copy"></p>
-      </section>
 
-      <!-- VISIT INFORMATION -->
-      <section class="content-section information-panel detail-information" aria-labelledby="visit-title">
-        <h2 id="visit-title">Plan your little detour</h2>
-        <dl class="place-facts">
-          <dt>Area</dt>
-          <dd id="detail-area">Midtown</dd>
-
-          <dt>Best for</dt>
-          <dd id="detail-best-for">A calm break</dd>
-
-          <dt>Place type</dt>
-          <dd id="detail-type">Cafe</dd>
-        </dl>
-        <p>
-          Mood tags describe a suggested experience, not live noise levels.
-          Check current hours before you go.
-        </p>
-      </section>
-
-      <!-- VISIT ACTIONS -->
-      <section class="content-section detail-actions" aria-labelledby="visit-actions-title">
-        <h2 id="visit-actions-title" class="visually-hidden">Ready to visit?</h2>
-        <p>
-          <a id="detail-map-link" class="button button-primary" href="https://maps.google.com/">
-            Open in Google Maps ↗
-          </a>
-        </p>
-        <p><a id="detail-back-link" class="text-link" href="recommendation.html">Back to recommendation</a></p>
-      </section>
+        <div class="detail-note">
+          <p id="detail-description"></p>
+          <p class="crowd-note">
+            <strong>Typical crowd pattern</strong>
+            <span id="detail-crowd"></span>
+            <small>Planning guidance, not live occupancy.</small>
+          </p>
+          <dl class="detail-facts">
+            <div><dt>Mood</dt><dd id="detail-mood"></dd></div>
+            <div><dt>Setting</dt><dd id="detail-type"></dd></div>
+            <div><dt>Area</dt><dd id="detail-area"></dd></div>
+            <div><dt>Signature view</dt><dd id="detail-landmark"></dd></div>
+          </dl>
+          <div class="result-actions">
+            <a id="detail-map-link" class="outline-button" href="https://maps.google.com/" target="_blank" rel="noopener">
+              <span>Open in Google Maps</span><span aria-hidden="true">↗</span>
+            </a>
+            <a id="detail-yelp-link" class="outline-button" href="https://www.yelp.com/" target="_blank" rel="noopener">
+              <span>View on Yelp</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="result-footnote">Check current hours and availability before visiting.</p>
+        </div>
+        <figure class="detail-visual">
+          <img id="detail-sketch" alt="" />
+          <figcaption>A stylized ink interpretation of a real Manhattan place.</figcaption>
+        </figure>
+      </article>
     </main>
 
-    <!-- SITE FOOTER -->
     <footer class="site-footer">
-      <div class="page-shell">
-        <p>Made for little detours in Manhattan.</p>
-        <p>NYC by Mood / 2026</p>
-      </div>
+      <p>Made for small detours and changing moods.</p>
+      <p>Manhattan · 2026</p>
     </footer>
     <script src="places.js"></script>
     <script src="result.js"></script>

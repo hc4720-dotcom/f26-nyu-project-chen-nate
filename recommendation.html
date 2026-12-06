@@ -3,89 +3,120 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="A single Manhattan recommendation from NYC by Mood."
-    />
-    <title>Your Recommendation | NYC by Mood</title>
+    <meta name="description" content="One thoughtful Manhattan recommendation from NYC by Mood." />
+    <title>Your place | NYC by Mood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- SITE HEADER AND NAVIGATION -->
-    <header class="site-header">
-      <div class="page-shell">
-        <a class="brand" href="index.html" aria-label="NYC by Mood home">
-          <span aria-hidden="true">☼</span> NYC by Mood
-        </a>
-
-        <nav aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a href="index.html">Explore</a></li>
-            <li><a href="index.html#how-it-works">How it works</a></li>
-          </ul>
-        </nav>
-        <details class="mobile-nav">
-          <summary aria-label="Open navigation">Menu</summary>
-          <nav aria-label="Mobile navigation">
-            <ul>
-              <li><a href="index.html">Explore</a></li>
-              <li><a href="index.html#how-it-works">How it works</a></li>
-            </ul>
-          </nav>
-        </details>
-      </div>
+    <header class="site-chrome">
+      <a class="wordmark" href="index.html" aria-label="NYC by Mood home">NYC by Mood</a>
+      <p class="chrome-note">One feeling · one place</p>
     </header>
 
-    <main id="main-content" class="page-shell recommendation-page">
-      <!-- RECOMMENDATION INTRODUCTION -->
-      <section class="content-section recommendation-intro" aria-labelledby="recommendation-title">
-        <p><a id="edit-choices-link" class="text-link" href="index.html">Go back · Edit choices</a></p>
-        <h1 id="recommendation-title">One good place to start.</h1>
-        <ul id="preference-tags" class="tag-list" aria-label="Selected preferences"></ul>
-      </section>
+    <main id="main-content" class="result-shell">
+      <div class="result-topline">
+        <ul id="preference-tags" class="result-tags" aria-label="Selected preferences"></ul>
+        <a id="edit-choices-link" class="edit-link" href="index.html?edit=1">Edit choices</a>
+      </div>
 
-      <!-- RECOMMENDATION ILLUSTRATION -->
-      <section class="content-section recommendation-visual" aria-labelledby="recommendation-visual-title">
-        <h2 id="recommendation-visual-title" class="visually-hidden">
-          Recommendation illustration
-        </h2>
-        <div class="place-visual" role="img" aria-label="Abstract illustration for the recommended place">
-          <span id="place-icon" class="place-icon" aria-hidden="true">☕</span>
-          <span id="place-visual-label">A calm city stop</span>
+      <section class="result-art reveal" aria-labelledby="place-name">
+        <header class="result-heading">
+          <div>
+            <p class="annotation">Your mood found a place</p>
+            <h1 id="place-name" class="result-name">REMI Flower &amp; Coffee</h1>
+          </div>
+          <p id="place-neighborhood" class="result-neighborhood">Turtle Bay · Manhattan</p>
+        </header>
+
+        <div class="venue-sketch" data-parallax aria-label="A hand-drawn ink illustration of the recommended place">
+          <img id="venue-sketch-image" class="venue-sketch-image" alt="" hidden />
+          <svg id="cafe-sketch" viewBox="0 0 760 620" aria-hidden="true">
+            <path d="M48 548h664M92 540V142h576v398M92 201h576" />
+            <path d="M115 198l25-48h480l25 48M140 150h480" />
+            <path d="M131 201v-27M190 201v-51M250 201v-51M310 201v-51M370 201v-51M430 201v-51M490 201v-51M550 201v-51M610 201v-27" />
+            <rect x="132" y="241" width="238" height="245" />
+            <rect x="400" y="241" width="225" height="245" />
+            <path d="M373 541V241M413 486V318h130v168M572 486V318h53" />
+            <path d="M171 391h151M184 391v95M308 391v95M204 363c2-30 20-47 43-47s41 17 43 47" />
+            <path d="M431 420h92M443 420v64M511 420v64M451 390h54M459 381c-10-16 2-24 8-32M482 381c-10-16 2-24 8-32" />
+            <circle cx="557" cy="364" r="22" />
+            <path d="M557 386v69M531 420l26-19 27 19M540 486l17-31 18 31" />
+            <path d="M116 519c42-11 75-8 110 0M485 519c48-10 89-8 128 0" />
+            <text id="cafe-sign" x="380" y="116" text-anchor="middle">CAFE</text>
+            <text x="178" y="272">WINDOW SEAT</text>
+          </svg>
+
+          <svg id="park-sketch" viewBox="0 0 760 620" aria-hidden="true" hidden>
+            <path d="M40 548h680M92 548c50-149 146-227 288-272 142 45 238 123 288 272" />
+            <path d="M281 548c21-94 52-170 99-242 47 72 78 148 99 242" />
+            <path d="M119 451V190M79 333c0-89 43-153 98-153s98 64 98 153" />
+            <path d="M620 451V176M552 314c0-90 43-154 98-154s98 64 98 154" />
+            <path d="M239 398V154M188 270c0-76 36-130 82-130s82 54 82 130" />
+            <path d="M504 392V157M444 270c0-79 37-135 86-135s86 56 86 135" />
+            <path d="M124 458h139M143 458v66M244 458v66M507 449h119M524 449v68M612 449v68" />
+            <path d="M328 423c12-43 30-67 52-67s40 24 52 67M380 356v111M353 467h54" />
+            <path d="M281 315h198M307 315v-70h146v70M333 245c4-39 23-60 47-60s43 21 47 60" />
+            <text id="park-sign" x="380" y="283" text-anchor="middle">PARK</text>
+            <path d="M54 570c155-18 262-8 328 0 92 11 183 7 324-3" />
+          </svg>
+        </div>
+        <div id="sketch-caption" class="sketch-caption">
+          <span aria-hidden="true">↳</span>
+          <span>A stylized ink interpretation of a real Manhattan place.</span>
         </div>
       </section>
 
-      <!-- RECOMMENDATION SUMMARY -->
-      <article class="content-section place-summary recommendation-summary" aria-labelledby="place-name">
-        <p id="place-meta" class="eyebrow">Cafe / Midtown</p>
-        <h2 id="place-name">REMI Flower &amp; Coffee</h2>
-        <p id="place-neighborhood">Turtle Bay, Manhattan</p>
-        <p id="place-description" class="intro-copy"></p>
-      </article>
+      <section class="result-story">
+        <div class="story-label reveal">
+          <p class="annotation">Why it fits this mood</p>
+          <span class="story-rule" aria-hidden="true"></span>
+        </div>
+        <div class="why-block reveal">
+          <h2 id="why-title" class="visually-hidden">Why it fits this mood</h2>
+          <p id="place-description"></p>
+          <p class="crowd-note">
+            <strong>Typical crowd pattern</strong>
+            <span id="place-crowd"></span>
+            <small>Planning guidance, not live occupancy.</small>
+          </p>
+        </div>
+      </section>
 
-      <!-- RECOMMENDATION ACTIONS -->
-      <section class="content-section recommendation-actions" aria-labelledby="recommendation-actions-title">
-        <h2 id="recommendation-actions-title" class="visually-hidden">
-          Choose your next step
-        </h2>
-        <p class="action-row">
-          <a id="view-place-link" class="button button-primary" href="detail.html">View this place</a>
-          <a id="change-choices-link" class="button button-secondary" href="index.html">Change choices</a>
-        </p>
-        <p><a id="map-link" class="text-link" href="https://maps.google.com/">Open in Google Maps ↗</a></p>
-        <p>Your choices stay with you as you continue.</p>
+      <section class="result-next reveal" aria-labelledby="next-title">
+        <div>
+          <p class="annotation">Keep moving</p>
+          <h2 id="next-title">Choose what<br />happens next.</h2>
+        </div>
+        <div>
+          <div class="result-actions">
+            <a id="map-link" class="outline-button" href="https://maps.google.com/" target="_blank" rel="noopener">
+              <span>Open in Google Maps</span><span aria-hidden="true">↗</span>
+            </a>
+            <a id="yelp-link" class="outline-button" href="https://www.yelp.com/" target="_blank" rel="noopener">
+              <span>View on Yelp</span><span aria-hidden="true">↗</span>
+            </a>
+            <a id="detail-link" class="outline-button" href="detail.html">
+              <span>See the place details</span><span aria-hidden="true">→</span>
+            </a>
+            <a id="try-another-link" class="outline-button try-again" href="#">
+              <span>Try another place</span><span aria-hidden="true">↻</span>
+            </a>
+          </div>
+          <p class="result-footnote">Recommendations are curated; hours and availability may change.</p>
+        </div>
       </section>
     </main>
 
-    <!-- SITE FOOTER -->
     <footer class="site-footer">
-      <div class="page-shell">
-        <p>Made for little detours in Manhattan.</p>
-        <p>NYC by Mood / 2026</p>
-      </div>
+      <p>Made for small detours and changing moods.</p>
+      <p>Manhattan · 2026</p>
     </footer>
+
     <script src="places.js"></script>
     <script src="result.js"></script>
   </body>

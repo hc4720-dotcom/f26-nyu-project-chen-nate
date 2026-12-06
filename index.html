@@ -3,150 +3,130 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="NYC by Mood helps people choose one thoughtful Manhattan destination based on mood, place type, and area."
-    />
-    <title>NYC by Mood | Find Your Kind of City</title>
+    <meta name="description" content="NYC by Mood turns how you feel into one thoughtful cafe or park recommendation in Manhattan." />
+    <title>NYC by Mood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!--
-      STRUCTURE AUDIT INVENTORY — OCTOBER 26, 2026
-
-      index.html, top to bottom:
-      1. Site header and primary navigation
-      2. Hero and entry action
-      3. Mood selection
-      4. Place-type selection
-      5. Manhattan-area selection
-      6. Selection summary and primary action
-      7. Site footer
-
-      recommendation.html, top to bottom:
-      1. Site header and primary navigation
-      2. Recommendation heading and active choices
-      3. Recommendation illustration
-      4. Place information
-      5. Recommendation actions
-      6. Site footer
-
-      detail.html, top to bottom:
-      1. Site header and primary navigation
-      2. Place heading and tags
-      3. Place illustration and description
-      4. Visit information
-      5. Visit actions
-      6. Site footer
-    -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- SITE HEADER AND NAVIGATION -->
-    <header class="site-header">
-      <div class="page-shell">
-        <a class="brand" href="index.html" aria-label="NYC by Mood home">
-          <span aria-hidden="true">☼</span> NYC by Mood
-        </a>
-
-        <nav aria-label="Primary navigation">
-          <ul class="nav-list">
-            <li><a href="index.html" aria-current="page">Explore</a></li>
-            <li><a href="#how-it-works">How it works</a></li>
-          </ul>
-        </nav>
-        <details class="mobile-nav">
-          <summary aria-label="Open navigation">Menu</summary>
-          <nav aria-label="Mobile navigation">
-            <ul>
-              <li><a href="index.html" aria-current="page">Explore</a></li>
-              <li><a href="#how-it-works">How it works</a></li>
-            </ul>
-          </nav>
-        </details>
-      </div>
+    <header class="site-chrome">
+      <a class="wordmark" href="index.html" aria-label="NYC by Mood home">NYC by Mood</a>
+      <p class="chrome-note">A hand-drawn way into Manhattan</p>
     </header>
 
-    <main id="main-content" class="page-shell selection-page">
-      <!-- HERO SECTION -->
-      <section class="content-section hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Manhattan, at your pace</p>
-        <h1 id="hero-title">Find your kind of city.</h1>
-        <p class="intro-copy">
-          Choose a mood, a place type, and an area. We'll find one spot to
-          match your moment.
-        </p>
-        <p class="hero-action"><a class="button button-primary" href="#mood">Start choosing</a></p>
+    <main id="main-content">
+      <section id="intro" class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="annotation">Long Island City · looking west</p>
+          <h1 id="intro-title">Let your mood<br />lead the way.</h1>
+          <p class="intro-lede">Tell us how you want the city to feel. We will draw one thoughtful place into view.</p>
+          <button id="start-button" class="ink-button" type="button">
+            Follow your mood into the city <span aria-hidden="true">→</span>
+          </button>
+        </div>
 
-        <div class="city-visual" role="img" aria-label="Abstract New York City mood map">
-          <span class="visual-kicker">NYC</span>
-          <strong>One mood.<br />One place.</strong>
-          <span class="visual-dot visual-dot-one" aria-hidden="true"></span>
-          <span class="visual-dot visual-dot-two" aria-hidden="true"></span>
+        <div class="skyline-stage" aria-label="A hand-drawn ink illustration of the Manhattan skyline viewed from Long Island City" role="img">
+          <svg class="skyline-sketch" viewBox="0 0 1200 620" aria-hidden="true">
+            <g class="skyline-lines" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path class="draw draw-1" d="M24 500 C170 480 280 494 410 485 S690 475 1175 492" />
+              <path class="draw draw-2" d="M42 518 C220 500 350 522 510 507 S850 502 1168 516" />
+              <path class="draw draw-3" d="M94 480 L94 398 L132 398 L132 453 L168 453 L168 372 L205 372 L205 470" />
+              <path class="draw draw-4" d="M219 476 L219 330 L264 330 L264 458 L302 458 L302 383 L339 383 L339 476" />
+              <path class="draw draw-5" d="M351 477 L351 298 L393 298 L393 472 M361 322 L384 322 M361 347 L384 347 M361 373 L384 373" />
+              <path class="draw draw-6" d="M410 477 L410 352 L453 352 L453 470 L479 470 L479 284 L519 284 L519 470" />
+              <path class="draw draw-7" d="M543 472 L543 250 L575 250 L575 472 M550 276 L568 276 M550 305 L568 305" />
+              <path class="draw draw-8" d="M598 472 L598 213 L638 213 L638 472 M606 240 L630 240 M606 272 L630 272" />
+              <path class="draw draw-9" d="M660 470 L660 165 L701 165 L701 470 M680 165 L680 110 M671 110 L689 110 M675 92 L685 92 M680 92 L680 61" />
+              <path class="draw draw-10" d="M720 470 L720 286 L758 286 L758 470 L785 470 L785 238 L825 238 L825 470" />
+              <path class="draw draw-11" d="M842 472 L842 320 L882 320 L882 468 L909 468 L909 258 L951 258 L951 471" />
+              <path class="draw draw-12" d="M969 475 L969 351 L1005 351 L1005 470 L1032 470 L1032 305 L1076 305 L1076 475 L1110 475 L1110 388 L1148 388 L1148 482" />
+              <path class="draw draw-13" d="M628 470 L628 301 L653 301 M706 471 L706 270 L724 270" />
+              <path class="draw draw-14" d="M22 553 C202 535 348 563 542 543 S883 545 1170 552" />
+              <path class="draw draw-15" d="M54 574 C263 561 410 582 602 568 S938 565 1144 577" />
+              <path class="draw draw-16" d="M875 565 C907 551 937 551 968 565 L1001 565 M919 550 L927 532 L946 532 L955 552" />
+            </g>
+            <g class="skyline-notes" fill="currentColor">
+              <text x="625" y="45">MANHATTAN</text>
+              <text x="986" y="603">EAST RIVER</text>
+            </g>
+            <path class="route-line" d="M1062 552 C923 513 816 494 705 475 C590 454 492 453 382 474" fill="none" stroke="currentColor" stroke-linecap="round" />
+          </svg>
+          <p class="skyline-caption">A city of a million options. Start with one feeling.</p>
         </div>
       </section>
 
-      <form class="preference-form" aria-label="Manhattan recommendation preferences">
-        <!-- MOOD SELECTION SECTION -->
-        <section id="mood" class="content-section" aria-labelledby="mood-title">
-          <p class="step-number" aria-hidden="true">1</p>
-          <h2 id="mood-title">Your mood</h2>
-          <p>What sounds good today?</p>
-          <fieldset class="choice-group">
-            <legend class="visually-hidden">Choose a mood</legend>
-            <div id="mood-options" class="choice-grid mood-grid"></div>
-            <noscript><p>Please enable JavaScript to load the mood choices.</p></noscript>
-          </fieldset>
-        </section>
+      <section id="wizard" class="wizard" aria-label="Build your recommendation" hidden>
+        <div class="wizard-header">
+          <a class="wordmark wizard-wordmark" href="index.html">NYC by Mood</a>
+          <div class="progress" aria-label="Recommendation progress">
+            <span id="progress-label">01 / 03</span>
+            <span class="progress-track" aria-hidden="true"><span id="progress-fill"></span></span>
+          </div>
+        </div>
 
-        <!-- PLACE TYPE SECTION -->
-        <section class="content-section" aria-labelledby="place-type-title">
-          <p class="step-number" aria-hidden="true">2</p>
-          <h2 id="place-type-title">Your kind of place</h2>
-          <p>Pick one kind of little detour.</p>
-          <fieldset class="choice-group">
-            <legend class="visually-hidden">Choose a place type</legend>
-            <div id="place-options" class="choice-grid place-grid"></div>
-          </fieldset>
-        </section>
+        <form id="preference-form" class="preference-form">
+          <section class="step-screen" data-step="0" aria-labelledby="mood-title">
+            <div class="step-heading">
+              <p class="annotation">01 · Set the feeling</p>
+              <h2 id="mood-title">How do you want<br />the city to feel?</h2>
+              <p>Choose the mood you want more of today.</p>
+            </div>
+            <fieldset>
+              <legend class="visually-hidden">Choose a mood</legend>
+              <div id="mood-options" class="mood-options"></div>
+            </fieldset>
+            <div class="step-actions">
+              <button class="text-button back-button" type="button">← Back</button>
+              <button class="ink-button next-button" type="button" disabled>Choose a mood</button>
+            </div>
+          </section>
 
-        <!-- AREA SELECTION SECTION -->
-        <section class="content-section" aria-labelledby="area-title">
-          <p class="step-number" aria-hidden="true">3</p>
-          <h2 id="area-title">Your area</h2>
-          <p>Where in Manhattan?</p>
-          <label class="select-label" for="area-select">Manhattan area</label>
-          <select id="area-select" class="area-select" name="area">
-            <option value="downtown">Downtown</option>
-            <option value="midtown" selected>Midtown</option>
-            <option value="uptown">Uptown</option>
-            <option value="anywhere">Anywhere</option>
-          </select>
-        </section>
+          <section class="step-screen" data-step="1" aria-labelledby="place-title" hidden>
+            <div class="step-heading">
+              <p class="annotation">02 · Choose the setting</p>
+              <h2 id="place-title">Where should this<br />mood take you?</h2>
+              <p>Choose the kind of place where you want to spend this moment.</p>
+            </div>
+            <fieldset>
+              <legend class="visually-hidden">Choose a place type</legend>
+              <div id="place-options" class="place-options"></div>
+            </fieldset>
+            <div class="step-actions">
+              <button class="text-button back-button" type="button">← Back</button>
+              <button class="ink-button next-button" type="button" disabled>Choose a place</button>
+            </div>
+          </section>
 
-        <!-- SELECTION SUMMARY AND PRIMARY ACTION -->
-        <section id="how-it-works" class="content-section selection-summary" aria-labelledby="summary-title">
-          <h2 id="summary-title" class="visually-hidden">Your choices</h2>
-          <p id="selection-line" class="selection-line">Quiet / Cafe / Midtown</p>
-          <p>One thoughtful pick. No endless lists.</p>
-          <p id="mood-feedback" class="mood-feedback" aria-live="polite">
-            We'll prioritize calm, low-noise spots.
-          </p>
-          <p class="summary-action">
-            <a id="recommendation-link" class="button button-primary" href="recommendation.html">
-              Show my recommendation
-            </a>
-          </p>
-        </section>
-      </form>
+          <section class="step-screen" data-step="2" aria-labelledby="area-title" hidden>
+            <div class="step-heading">
+              <p class="annotation">03 · Place it on the map</p>
+              <h2 id="area-title">Which part of<br />Manhattan?</h2>
+              <p>Keep it nearby, or let the mood choose anywhere.</p>
+            </div>
+            <fieldset>
+              <legend class="visually-hidden">Choose a Manhattan area</legend>
+              <div id="area-options" class="area-options"></div>
+            </fieldset>
+            <div class="step-actions">
+              <button class="text-button back-button" type="button">← Back</button>
+              <a id="recommendation-link" class="ink-button is-disabled" aria-disabled="true">Draw my place →</a>
+            </div>
+          </section>
+        </form>
+
+        <p id="selection-status" class="visually-hidden" aria-live="polite"></p>
+      </section>
     </main>
 
-    <!-- SITE FOOTER -->
     <footer class="site-footer">
-      <div class="page-shell">
-        <p>Made for little detours in Manhattan.</p>
-        <p>NYC by Mood / 2026</p>
-      </div>
+      <p>Made for small detours and changing moods.</p>
+      <p>Manhattan · 2026</p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
