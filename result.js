@@ -5,13 +5,14 @@ const choices = {
   mood: NYC_BY_MOOD_LABELS.moods[resultParams.get("mood")] ? resultParams.get("mood") : "quiet",
   type: NYC_BY_MOOD_LABELS.types[resultParams.get("type")] ? resultParams.get("type") : "cafe",
   area: NYC_BY_MOOD_LABELS.areas[resultParams.get("area")] ? resultParams.get("area") : "midtown",
-  place: resultParams.get("place") || null
+  place: resultParams.get("place") || null,
+  avoid: resultParams.get("avoid") || null
 };
 
 const place = getNYCRecommendation(choices);
 const baseChoices = { mood: choices.mood, type: choices.type, area: choices.area };
 const currentQuery = new URLSearchParams({ ...baseChoices, place: place.id }).toString();
-const nextQuery = new URLSearchParams(baseChoices).toString();
+const nextQuery = new URLSearchParams({ ...baseChoices, avoid: place.id }).toString();
 
 function renderTags(container) {
   container.replaceChildren();

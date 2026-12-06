@@ -162,10 +162,14 @@ function nextRandomPlace(matches, choices) {
     saved = { remaining: [], last: null };
   }
 
-  let remaining = saved.remaining.filter((id) => validIds.has(id));
+  let remaining = saved.remaining.filter((id) => validIds.has(id) && id !== choices.avoid);
   if (!remaining.length) {
-    remaining = shufflePlaceIds(matches.map((place) => place.id));
-    if (remaining.length > 1 && remaining[0] === saved.last) {
+    const availableIds = matches
+      .map((place) => place.id)
+      .filter((id) => matches.length === 1 || id !== choices.avoid);
+    remaining = shufflePlaceIds(availableIds);
+    const lastShown = choices.avoid || saved.last;
+    if (remaining.length > 1 && remaining[0] === lastShown) {
       [remaining[0], remaining[1]] = [remaining[1], remaining[0]];
     }
   }
